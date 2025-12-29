@@ -1,3 +1,5 @@
+#simple calculator program
+
 print("Simple Calculator")
 
 #Taking inputs 
